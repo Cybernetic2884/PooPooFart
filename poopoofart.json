@@ -1,0 +1,18 @@
+{
+  "id": "poopoofart",
+  "name": "Poopoofart",
+  "author": [
+    "Cybernetic"
+  ],
+  "description": "Diabolical jokers",
+  "prefix": "poopoofa",
+  "main_file": "main.lua",
+  "version": "1.0.0",
+  "priority": 0,
+  "badge_colour": "666665",
+  "badge_text_colour": "FFFFFF",
+  "display_name": "PooPooFart",
+  "dependencies": [
+    "Steamodded (>=1.0.0~BETA-0711a)"
+  ]
+}
